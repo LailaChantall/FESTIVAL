@@ -1,0 +1,102 @@
+/*********** Index ***********/
+.grid_2_1 {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+@media (min-width: 840px) {
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .grid_2_1 {
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+  }
+}
+
+/*********************** Footer****************/
+
+.grid_3_1 > div {
+  display: flex;
+  align-items: center; /* keep them vertically centered */
+  justify-content: flex-end; /* move everything to the right */
+  gap: 25px; /* space between icon and text */
+  margin: 40px 0;
+}
+/*************Speakers***********/
+.grid_2_1_1 {
+  text-align: right;
+  width: 350px;
+  max-width: none;
+  height: auto;
+  transform: scaleX(-1);
+}
+.container {
+  width: 120px;
+  overflow: hidden;
+}
+.bar {
+  display: inline-block;
+  background-color: #b97945;
+  color: black;
+  padding: 16px 40px;
+  border-radius: 50px;
+  font-family: "Georgia", serif;
+  font-weight: 700;
+  font-size: 28px;
+  margin: 0;
+}
+
+.grid_3_1 img {
+  width: 100px;
+  height: auto;
+}
+
+.socials {
+  display: flex;
+  justify-content: center; /* centers icons horizontally */
+  align-items: center; /* keeps them vertically aligned */
+  gap: 40px; /* space between icons */
+  margin: 60px auto; /* center the whole row */
+}
+
+.social-icon {
+  width: 100px;
+  height: auto;
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+.social-iconinstagram {
+  transform: scale(1.6);
+} /* hover the link, scale the img */
+
+/****************************SECOND PAGE**********************/
+/****************Teskt******************/
+.grid_1_1_1_1 {
+  text-align: center;
+}
+.about-row {
+  display: flex;
+  align-items: flex-start; /* top-align text with image */
+  gap: 28px; /* space between image and text */
+  max-width: 1100px; /* keep content line-length nice */
+  margin: 0 auto; /* center the whole row */
+  padding: 16px 24px;
+}
+.about-row img {
+  width: 400px; /* set the image size */
+  height: auto;
+  border-radius: 5px; /* optional: smooth corners */
+  transform: none; /* remove any mirroring */
+  flex-shrink: 0; /* prevent the image from shrinking */
+}
+
+.about-row p {
+  flex: 1;
+  text-align: left;
+}
+
+/*****************************************FOURTH PAGE********************************/

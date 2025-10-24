@@ -1,0 +1,246 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/*************** Tekst *********************/
+p {
+  margin-block: 2rem;
+  font-size: 1.5rem;
+  font-style: normal;
+  text-wrap: wrap;
+}
+h1 {
+  margin-block: 1.9rem;
+  font-size: 44px;
+  font-weight: 700;
+  font-style: normal;
+  text-align: center;
+}
+h2 {
+  margin-block: 1.9rem;
+  font-size: 44px;
+  font-weight: 700;
+  font-style: normal;
+  text-align: center;
+  background-color: #eba355b1;
+}
+body {
+  /* 🎨 Create the ombre background */
+  background: linear-gradient(to bottom,  #e6bf9b, #e6bf9b, #da9254);
+
+  /* Make sure it fills the whole page */
+  min-height: 100vh;
+  margin: 0;
+}
+
+  .section-title {
+  background-color: #d89554;     /* same warm tan/orange tone */
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  font-size: 2rem;
+  text-align: center;
+  padding: 10px 40px;            /* space inside the box */
+  display: inline-block;         /* shrink to fit text */
+  margin: 20px auto;             /* centers it horizontally */
+}
+.center-box {
+  text-align: center;
+ }
+/******************** First Page *****************************/
+
+/************* Imagines****************/
+.image-container {
+  position: relative;
+  width: 100%;
+  display: inline-block;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+#img1 {
+  width: 900px;
+  height: auto;
+  display: block;
+  margin: auto;
+  padding: 4;
+}
+#img2 {
+  width: 500px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  padding: 4;
+}
+#img3 {
+  width: 500px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  padding: 3;
+}
+
+/******************Menu********************/
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #eba355b1;
+  box-shadow: 0 10px 10px #c7843bb1;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 0px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 3px;
+  color: #0f0000;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a:hover {
+  color: #f5f5f4;
+}
+
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #333333;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #333333;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  display: none;
+}
+/**********************FOOTER****************/
+/*******************Bar********************/
+.bar-wrap {
+  text-align: center;
+}
+.bar {
+  display: inline-block;
+  background:  #d18648;
+  padding: 0px 22px;
+  margin: 30px;
+}
+/* make it look like your oval text */
+.signup-btn {
+  background-color:  #d18648; /* tan/brown color */
+  color: black;
+  padding: 16px 40px;
+  border-radius: 50px;
+  font-family: "Georgia", serif;
+  font-weight: 700;
+  font-size: 28px;
+  text-decoration: none; /* remove underline */
+  display: inline-block;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* hover effect for interactivity */
+.signup-btn:hover {
+  background-color: #54473a; /* darker shade on hover */
+  transform: scale(1.05); /* subtle pop */
+  cursor: pointer;
+}
+
+
+/*************Button****************/
+.festival-btn {
+  position: absolute;
+  top: 34%;
+  left: 51%;
+  transform: translate(-50%, -50%);
+  background-color: #d18b44;
+  color: rgb(2, 0, 0);
+  font-weight: bold;
+  padding: 15px 30px;
+  border: 5;
+  cursor: pointer;
+  font-size: 32px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.festival-btn:hover {
+  background-color: #54473a;
+  color: white;
+  cursor: pointer;
+}
+
+/******************************************** FOURTH Page *********************************/
+
+/* center the card on the page (optional) */
+.who-section { display:flex; justify-content:center; }
+
+/* the image container */
+.image-wrapper {
+  position: relative;           /* key: allows absolute positioning of the title */
+  display: inline-block;
+}
+
+/* the image */
+.who-img {
+  width: 480px;                 /* adjust as you like */
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+/* the orange label over the image */
+.who-title {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  margin: 0;
+  padding: 8px 18px;
+  background: #d38a4b;          /* or rgba(211,138,75,.9) for slight transparency */
+  color: #000;
+  font-weight: 800;
+  font-size: 1.5rem;
+  border: 2px solid #3b2a18;    /* optional border like your other boxes */
+  box-shadow: 0 2px 8px rgba(0,0,0,.15); /* optional */
+}
+
